@@ -476,3 +476,7 @@ section {
         display: none;
     }
 }
+    #scroll-cue {
+        display: none;
+    }
+}
