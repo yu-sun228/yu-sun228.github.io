@@ -1,15 +1,19 @@
-.detail-body p + p {
-    margin-top: 0.95rem;
+.detail-body {
+    margin-top: 1.5rem;
 }
 
 .detail-body p {
-    line-height: 1.62;
+    line-height: 1.65;
     font-size: 0.98rem;
     color: #111111;
 }
 
+.detail-body p + p {
+    margin-top: 1.45rem;
+}
+
 .detail-figure {
-    margin: 1.25rem auto;
+    margin: 1.5rem auto;
     max-width: 680px;
     text-align: center;
 }
@@ -49,8 +53,14 @@
     justify-content: center;
 }
 
+.media-slot.blank-image-holder {
+    min-height: 170px;
+    background-color: #ffffff;
+    border: 1px solid rgba(17, 17, 17, 0.28);
+}
+
 .detail-figure figcaption {
-    margin-top: 0.45rem;
+    margin-top: 0.5rem;
     font-size: 0.86rem;
     color: #555555;
 }
