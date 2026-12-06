@@ -125,7 +125,7 @@
                                 <img src="assets/marion2026/original-2.png" alt="Original BetterImpact guide page 2">
                             </div>
                         </div>
-                        <figcaption>Pages extracted from the original website guides</figcaption>
+                        <figcaption>Original Document</figcaption>
                     </figure>
 
                     <p>The goal of the internship was to create a full volunteer guide which gives updated information from the 2021 version, and create a new administrator guide which gives new information about the administrative side of the BetterImpact website.</p>
@@ -146,7 +146,7 @@
                         <div class="media-slot single-slot-below">
                             <img src="assets/marion2026/overleaf.png" alt="Overleaf workspace view">
                         </div>
-                        <figcaption>Overleaf editor pages from volunteer and administrator guide</figcaption>
+                        <figcaption>Renewed Documents / Overleaf Editor</figcaption>
                     </figure>
 
                     <p>As a result, I expanded the original 10-page volunteer guide to 33 pages, and created an administrator guide of 14 pages. The updated guides include up-to-date information, an interactive index and links, and detailed images for users. The results for the internship were organized in an academic poster and presented at the end-of-the semester presentation for the ALP program.</p>
@@ -155,7 +155,7 @@
                         <div class="media-slot">
                             <img src="assets/marion2026/alp-poster.jpg" alt="Final Poster for ALP">
                         </div>
-                        <figcaption>Final Poster for ALP</figcaption>
+                        <figcaption>Final Poster</figcaption>
                     </figure>
                 </div>
                 <div class="btn-group font-body">
@@ -182,14 +182,21 @@
 
                     <figure class="detail-figure">
                         <div class="media-slot">
-                            <img src="assets/coauthor2024/table-1.png" alt="Literature review summary table for older adults wearable study">
-                        </div>
-                        <figcaption>Literature Review Summary Table</figcaption>
-                    </figure>
-
-                    <figure class="detail-figure">
-                        <div class="media-slot">
-                            <img src="assets/coauthor2024/coauthor-poster.jpg" alt="Final Poster for Sleep, Balance, and Cognition study" onerror="this.onerror=null; this.src='assets/coauthor2024/coauthor-poster.png';">
+                            <img
+                                src="assets/coauthor2024/coauthor-poster.jpg"
+                                alt="Final Poster for Sleep, Balance, and Cognition study"
+                                data-fallbacks='["assets/coauthor2024/coauthor-poster.png","assets/coauthor2024/coauthor-poster.JPG","assets/coauthor2024/coauthor-poster.PNG","assets/coauthor2024/coautor-poster.jpg","assets/coauthor2024/coautor-poster.png"]'
+                                onerror="
+                                    const list = JSON.parse(this.dataset.fallbacks || '[]');
+                                    const i = Number(this.dataset.fbIdx || 0);
+                                    if (i < list.length) {
+                                        this.dataset.fbIdx = String(i + 1);
+                                        this.src = list[i];
+                                    } else {
+                                        this.onerror = null;
+                                    }
+                                "
+                            >
                         </div>
                         <figcaption>Final Poster</figcaption>
                     </figure>
@@ -330,19 +337,4 @@
                     <span class="skill-tag">Analytical Writing</span>
                 </div>
                 <div class="detail-body font-body">
-                    <p>The essays were with class AML2070: Survey of American Literature. The compilation of essays gathers analytical essays written in response to shared readings and course discussions, including work from Survey of American Literature (AML2070). Even though literature sat outside my Economics major, reading closely and writing essays gave me room to examine complex texts, histories, and ideas around human experience and communication.</p>
-
-                    <p>Across these essays, including my final portfolio on race, inequality, religion, and LGBTQ rights in modern America, I worked through how historical context, power, and personal identity shape people's lived realities. For instance, I looked at how Miné Okubo's relative social position and career path in Citizen 13660 differed from the broader Japanese American experience during and after World War II internment, and how Tony Kushner's Angels in America explores clashes between rigid religious beliefs, denial, and changing social values.</p>
-
-                    <p>Every piece in the compilation went through a collaborative loop: we discussed the readings in a group setting first, then completed peer review and revision sessions for each essay. Going back through drafts with feedback from peers helped me test arguments, catch blind spots, and make my writing sharper and clearer.</p>
-                </div>
-                <div class="btn-group font-body">
-                    <a href="assets/Essays.pdf" class="btn btn-pill" target="_blank" rel="noopener">Essays</a>
-                </div>
-            </article>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
-</body>
-</html>
+                    <p>The essays were with class AML2070: Survey of American Literature. The compilation of essays gathers analytical essays written in response to shared readings and course discussions, including work from Survey of American Literature (AML2070). Even though literature sat outside my Economics major, reading closely and writing essays gave me room to examine complex
