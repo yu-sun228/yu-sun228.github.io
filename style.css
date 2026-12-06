@@ -110,14 +110,14 @@ body {
 }
 
 .tile-title {
-    font-size: 1.05rem;
+    font-size: 1.24rem;
     font-weight: 700;
-    line-height: 1.28;
+    line-height: 1.26;
     color: inherit;
 }
 
 .tile-year {
-    font-size: 0.92rem;
+    font-size: 1.06rem;
     font-weight: 700;
     color: #444444;
     transition: color 0.14s ease;
@@ -131,10 +131,10 @@ body {
 }
 
 .tile-tag {
-    font-size: 0.75rem;
+    font-size: 0.86rem;
     font-weight: 700;
     line-height: 1.2;
-    padding: 4px 8px;
+    padding: 5px 9px;
     border-radius: 5px;
     background-color: rgba(17, 17, 17, 0.08);
     color: #2b2b2b;
@@ -191,14 +191,14 @@ body {
 }
 
 .detail-title {
-    font-size: 1.65rem;
-    line-height: 1.25;
+    font-size: 1.95rem;
+    line-height: 1.22;
     color: #111111;
 }
 
 .detail-year {
     margin-top: 0.35rem;
-    font-size: 1.05rem;
+    font-size: 1.18rem;
     font-weight: 700;
     color: #3d3d3d;
 }
@@ -211,7 +211,7 @@ body {
 }
 
 .skill-tag {
-    font-size: 0.84rem;
+    font-size: 0.95rem;
     font-weight: 700;
     line-height: 1.2;
     padding: 5px 11px;
@@ -288,12 +288,16 @@ body {
     }
 
     .tile-title {
-        font-size: 0.92rem;
+        font-size: 1.08rem;
+    }
+
+    .tile-year {
+        font-size: 0.98rem;
     }
 
     .tile-tag {
-        font-size: 0.68rem;
-        padding: 3px 6px;
+        font-size: 0.78rem;
+        padding: 4px 7px;
     }
 }
 
@@ -316,6 +320,14 @@ body {
     }
 
     .detail-title {
-        font-size: 1.3rem;
+        font-size: 1.5rem;
+    }
+
+    .detail-year {
+        font-size: 1.08rem;
+    }
+
+    .skill-tag {
+        font-size: 0.88rem;
     }
 }
