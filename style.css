@@ -240,6 +240,10 @@ body {
     text-align: center;
 }
 
+.detail-figure:has(.figure-pair) {
+    max-width: 740px;
+}
+
 .figure-pair {
     display: flex;
     align-items: center;
@@ -288,7 +292,7 @@ body {
 
 .figure-pair .media-slot img {
     max-width: 100%;
-    max-height: 235px;
+    max-height: 360px;
 }
 
 .detail-figure figcaption {
