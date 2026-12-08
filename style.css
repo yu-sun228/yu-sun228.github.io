@@ -220,13 +220,12 @@ body {
     background-color: rgba(61, 61, 61, 0.09);
 }
 
-/* CENTERED QUOTED SUMMARY BLOCK WITH DIVIDER ACCENT */
+/* LEFT-ALIGNED SUMMARY BLOCK WITH LEFT ACCENT BAR */
 .detail-summary {
-    margin: 1.5rem auto 1.75rem;
-    padding: 1.25rem 1.5rem 1.5rem;
-    max-width: 660px;
-    text-align: center;
-    position: relative;
+    margin: 1.5rem 0 1.75rem;
+    padding: 0.25rem 0 1.45rem;
+    max-width: 100%;
+    text-align: left;
     border-bottom: 1px solid rgba(17, 17, 17, 0.2);
 }
 
@@ -236,7 +235,7 @@ body {
     width: 44px;
     height: 2px;
     background-color: var(--accent-bg, #111111);
-    margin: 0 auto 0.95rem;
+    margin: 0 0 0.85rem;
 }
 
 .detail-summary p {
