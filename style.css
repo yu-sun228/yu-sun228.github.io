@@ -276,6 +276,7 @@ body {
 
 .detail-list {
     margin-top: 0.85rem;
+    margin-bottom: 1.45rem;
     padding-left: 1.35rem;
     line-height: 1.62;
     font-size: 0.98rem;
@@ -380,4 +381,81 @@ body {
 }
 
 #top-header .btn.btn-pill:hover {
-    background
+    background-color: #111111;
+    border-color: #111111;
+    color: #ffffff;
+}
+
+.detail-panel .btn.btn-pill:hover {
+    background-color: var(--accent-bg, #111111);
+    border-color: var(--accent-bg, #111111);
+    color: var(--accent-text, #ffffff);
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 820px) {
+    .header-intro {
+        font-size: 0.82rem;
+    }
+
+    #tile-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-tile {
+        padding: 0.95rem;
+    }
+
+    .tile-title {
+        font-size: 1.08rem;
+    }
+
+    .tile-year {
+        font-size: 0.98rem;
+    }
+
+    .tile-tag {
+        font-size: 0.78rem;
+        padding: 4px 7px;
+    }
+
+    .figure-pair {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .figure-pair .media-slot + .media-slot::before {
+        display: none;
+    }
+}
+
+@media (max-width: 520px) {
+    #main-view {
+        padding: 1.1rem 1rem 2.5rem;
+    }
+
+    #top-header h1 {
+        font-size: 1.75rem;
+    }
+
+    #tile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-tile {
+        aspect-ratio: auto;
+        min-height: 210px;
+    }
+
+    .detail-title {
+        font-size: 1.5rem;
+    }
+
+    .detail-year {
+        font-size: 1.08rem;
+    }
+
+    .skill-tag {
+        font-size: 0.88rem;
+    }
+}
